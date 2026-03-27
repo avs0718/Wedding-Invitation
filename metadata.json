@@ -1,0 +1,7 @@
+{
+  "name": "Anand & Muktha Wedding Invitation",
+  "description": "A traditional Hindu Kerala wedding invitation for Anand and Muktha, featuring a warm cultural design and event details.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

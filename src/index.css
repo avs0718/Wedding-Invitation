@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Pinyon+Script&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-display: "Cinzel", serif;
+  --font-decorative: "Cinzel Decorative", serif;
+  --font-script: "Pinyon Script", cursive;
+  --font-sans: "Inter", sans-serif;
+
+  --color-kasavu-gold: #D4AF37;
+  --color-kasavu-cream: #FDFBF0;
+  --color-manga-green: #2D5A27;
+  --color-temple-red: #8B0000;
+  --color-deep-forest: #1B3B18;
+}
+
+@layer base {
+  body {
+    @apply bg-deep-forest text-kasavu-cream font-sans;
+  }
+}
+
+.kasavu-border {
+  border: 12px solid transparent;
+  border-image: repeating-linear-gradient(45deg, #D4AF37, #D4AF37 10px, #2D5A27 10px, #2D5A27 20px) 1;
+}
+
+.gold-gradient-text {
+  @apply bg-clip-text text-transparent bg-linear-to-r from-kasavu-gold via-yellow-400 to-kasavu-gold;
+}
+
+.green-gradient-text {
+  @apply bg-clip-text text-transparent bg-linear-to-r from-manga-green via-white to-manga-green;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.traditional-pattern {
+  background-image: radial-gradient(#D4AF37 0.5px, transparent 0.5px);
+  background-size: 20px 20px;
+  opacity: 0.05;
+}
